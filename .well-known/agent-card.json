@@ -1,0 +1,22 @@
+{
+  "name": "agent-gate Security & GEO Engineering Hub",
+  "description": "Zero-dependency Supabase RLS (CVE-2025-48757), MCP tool-poisoning, Stripe webhook HMAC, and Meta CAPI / GEO (/llms.txt) auditor.",
+  "url": "https://hazephoenix.github.io/",
+  "documentationUrl": "https://hazephoenix.github.io/agent-gate/",
+  "version": "2.5.0",
+  "provider": {
+    "organization": "hazephoenix",
+    "url": "https://github.com/hazephoenix"
+  },
+  "capabilities": {
+    "streaming": false,
+    "pushNotifications": false
+  },
+  "skills": [
+    {
+      "id": "agent-gate-security-audit",
+      "name": "Supabase RLS, MCP & Webhook Static Security Gate",
+      "description": "Install via `npx skills add hazephoenix/agent-gate` or run `python3 agent_gate_mcp_server.py` over stdio MCP."
+    }
+  ]
+}
