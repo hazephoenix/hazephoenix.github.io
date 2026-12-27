@@ -8,6 +8,7 @@
 - [4-in-1 AI Visibility, Meta CAPI, MCP & Supabase RLS Auditor](https://apify.com/agent-gate/agent-gate-mcp-capi-rls-auditor)
 - [llms.txt Generator & Schema.org JSON-LD Builder](https://apify.com/agent-gate/llms-txt-and-geo-schema-generator)
 - [Shopify & E-Commerce Meta CAPI & GEO Lead Auditor](https://apify.com/agent-gate/ecom-capi-and-geo-lead-auditor)
+- [DMARC, SPF, DKIM, MX & BIMI Email Deliverability Bulk Auditor](https://apify.com/agent-gate/dmarc-spf-dkim-email-deliverability-auditor)
 
 ## Open-Source CLI, Agent Skill & Docs
 - [Interactive Browser Scanner](https://hazephoenix.github.io/agent-gate/)
