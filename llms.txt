@@ -1,0 +1,13 @@
+# Denis (hazephoenix) — AI Security, MCP & Revenue Telemetry Engineering
+
+> Zero-dependency security gates (`agent-gate`), Model Context Protocol (MCP) hardening, AI Search (`GEO` / `/llms.txt` & `Schema.org JSON-LD`) deployments, and privacy-safe Server-Side Meta CAPI pipelines.
+
+## Open-Source Tools & Agent Skills
+- [agent-gate Interactive Demo](https://hazephoenix.github.io/agent-gate/): Browser-based Supabase RLS (`CVE-2025-48757`), MCP & CAPI static analyzer
+- [agent-gate Repository & Stdio MCP Server](https://github.com/hazephoenix/agent-gate): Zero-dependency CLI + JSON-RPC 2.0 Stdio MCP Server + `npx skills add hazephoenix/agent-gate`
+- [Apify Zero-Proxy GEO & CAPI Actors](https://github.com/hazephoenix/apify-geo-capi-actors): 3 production Apify Actors for `/llms.txt` generation, clinic privacy audits, and Shopify/WooCommerce CAPI qualification
+
+## Fixed-Scope 48h B2B Engineering Sprints
+- AI Search Visibility (`GEO` / `/llms.txt` + `Organization` / `MedicalClinic` / `OnlineStore` JSON-LD + CI `noindex` guard): $500–$1,800 (24–48h)
+- Privacy-Safe Server-Side Meta CAPI (`event_id` deduplication + Consent Mode v2 + sensitive URL scrubbing): $500–$1,800 (48h)
+- Contact: `guardeden@gmail.com`
