@@ -1,13 +1,17 @@
-# Denis (hazephoenix) — AI Security, MCP & Revenue Telemetry Engineering
+# Denis (hazephoenix) — AI Security, Remote MCP & Revenue Telemetry Engineering
 
-> Zero-dependency security gates (`agent-gate`), Model Context Protocol (MCP) hardening, AI Search (`GEO` / `/llms.txt` & `Schema.org JSON-LD`) deployments, and privacy-safe Server-Side Meta CAPI pipelines.
+> Zero-dependency security gates (`agent-gate v2.6.0`), Dual-Transport Stdio & Streamable-HTTP MCP Server, 4 live Apify Store Cloud Actors, AI Search (`GEO` / `/llms.txt` & `Schema.org JSON-LD`) deployments, DMARC alignment, and privacy-safe Server-Side Meta CAPI pipelines.
 
-## Open-Source Tools & Agent Skills
-- [agent-gate Interactive Demo](https://hazephoenix.github.io/agent-gate/): Browser-based Supabase RLS (`CVE-2025-48757`), MCP & CAPI static analyzer
-- [agent-gate Repository & Stdio MCP Server](https://github.com/hazephoenix/agent-gate): Zero-dependency CLI + JSON-RPC 2.0 Stdio MCP Server + `npx skills add hazephoenix/agent-gate`
-- [Apify Zero-Proxy GEO & CAPI Actors](https://github.com/hazephoenix/apify-geo-capi-actors): 3 production Apify Actors for `/llms.txt` generation, clinic privacy audits, and Shopify/WooCommerce CAPI qualification
+## Live Public Cloud Actors (Official Apify Store)
+- [Apify Creator Storefront](https://apify.com/agent-gate)
+- [agent-gate Remote Streamable-HTTP MCP Server](https://apify.com/agent-gate/agent-gate-mcp-server): `https://agent-gate--agent-gate-mcp-server.apify.actor/mcp`
+- [4-in-1 AI Visibility, Meta CAPI, MCP & Supabase RLS Auditor](https://apify.com/agent-gate/agent-gate-mcp-capi-rls-auditor)
+- [llms.txt Generator & Schema.org JSON-LD Builder](https://apify.com/agent-gate/llms-txt-and-geo-schema-generator)
+- [Shopify & E-Commerce Meta CAPI & GEO Lead Auditor](https://apify.com/agent-gate/ecom-capi-and-geo-lead-auditor)
 
-## Fixed-Scope 48h B2B Engineering Sprints
-- AI Search Visibility (`GEO` / `/llms.txt` + `Organization` / `MedicalClinic` / `OnlineStore` JSON-LD + CI `noindex` guard): $500–$1,800 (24–48h)
-- Privacy-Safe Server-Side Meta CAPI (`event_id` deduplication + Consent Mode v2 + sensitive URL scrubbing): $500–$1,800 (48h)
+## Open-Source CLI, Agent Skill & Docs
+- [Interactive Browser Scanner](https://hazephoenix.github.io/agent-gate/)
+- [GitHub Repository (`v2.6.0`)](https://github.com/hazephoenix/agent-gate): `uvx --from git+https://github.com/hazephoenix/agent-gate agent-gate --scan-dir .` / `npx skills add hazephoenix/agent-gate`
+- [Privacy Policy](https://hazephoenix.github.io/privacy.html)
+- [Terms of Service](https://hazephoenix.github.io/terms.html)
 - Contact: `guardeden@gmail.com`
